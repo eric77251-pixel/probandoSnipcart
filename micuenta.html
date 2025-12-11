@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mi Cuenta</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="CSS/estilos.css">
+<link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.4.1/default/snipcart.css">
+</head>
+<body>
+
+<div class="topbar">
+<div class="container">
+<ul class="topbar__list">
+<li>Envío el mismo día</li>
+<li>Gratis desde $50</li>
+<li>Soporte 24/7</li>
+</ul>
+</div>
+</div>
+
+<header class="header">
+<div class="container header__inner">
+<a href="index.html"><img src="img/logo.png" class="logo"></a>
+
+<form class="search">
+<input type="search" placeholder="Buscar productos...">
+<button class="btn btn--primary">🔎</button>
+</form>
+
+<nav class="header__actions">
+<a href="micuenta.html" class="link">Mi cuenta</a>
+
+<a href="#" class="cart snipcart-checkout">
+<span class="cart__badge snipcart-items-count">0</span>
+</a>
+</nav>
+</div>
+</header>
+
+<section class="products">
+<div class="container">
+<h3 class="section__title">Mi Cuenta</h3>
+
+<div class="grid">
+
+<div class="card">
+<h4 class="card__title">Datos del Cliente</h4>
+<p>Nombre: Juan Pérez</p>
+<p>Email: juan@email.com</p>
+<p>Teléfono: 6000-1234</p>
+<button class="btn btn--primary">Editar</button>
+</div>
+
+<div class="card">
+<h4 class="card__title">Dirección</h4>
+<p>Ciudad de Panamá</p>
+<p>Brisas del Golf</p>
+<p>Casa #23</p>
+<button class="btn btn--primary">Editar</button>
+</div>
+
+<div class="card">
+<h4 class="card__title">Pedidos recientes</h4>
+<p>Pedido #1023 - $24.50</p>
+<p>Pedido #1024 - $18.30</p>
+<button class="btn btn--primary snipcart-user-profile">Ver pedidos</button>
+</div>
+
+<div class="card">
+<h4 class="card__title">Seguridad</h4>
+<p>Cambiar contraseña</p>
+<button class="btn btn--primary">Actualizar</button>
+</div>
+
+</div>
+</div>
+</section>
+
+<div hidden id="snipcart" data-api-key="ZTNiZjU5NTAtMDViMy00NjJkLThkZDctMmVlOGI2OGY3MDEwNjM5MDEwMTQ2NTIxNTk3MDE4"></div>
+<script src="https://cdn.snipcart.com/themes/v3.4.1/default/snipcart.js"></script>
+
+</body>
+</html>
+<script>
+  // Inicializar Snipcart
+  document.addEventListener('snipcart.ready', function() {
+    console.log('Snipcart is ready!');
+  });

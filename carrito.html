@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carrito | Distribuidora</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="CSS/estilos.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.4.1/default/snipcart.css" />
+<script async src="https://cdn.snipcart.com/themes/v3.4.1/default/snipcart.js"></script>
+<div hidden id="snipcart" data-api-key="NDBjYzE1Y2ItYzAzZS00MWYyLWE2OTUtNjZlYjIxNzRmNjVlNjM5MDEwMjAzNDQ0MjIzMDU4"></div> 
+</head>
+<body>
+
+<div class="topbar">
+<div class="container">
+<ul class="topbar__list">
+<li>Envío el mismo día</li>
+<li>Gratis desde $50</li>
+<li>Soporte 24/7</li>
+</ul>
+</div>
+</div>
+
+<header class="header">
+<div class="container header__inner">
+<a href="index.html"><img src="img/logo.png" class="logo"></a>
+<nav class="header__actions">
+<a href="micuenta.html" class="link">Mi cuenta</a>
+</nav>
+</div>
+</header>
+
+<section class="products">
+<div class="container">
+<h3 class="section__title">Carrito de Compras</h3>
+
+<div id="lista-carrito" class="grid"></div>
+
+<h2 style="margin-top:20px">Total: <span id="total">$0.00</span></h2>
+
+<button id="comprar" class="btn btn--primary" style="margin-top:20px">Comprar</button>
+
+</div>
+</section>
+
+<script>
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+const lista = document.getElementById("lista-carrito");
+const total = document.getElementById("total");
+
+function mostrarCarrito() {
+  lista.innerHTML = "";
+  let suma = 0;
+
+  carrito.forEach((producto, index) => {
+    suma += producto.precio;
+
+    lista.innerHTML += `
+      <article class="card">
+        <div class="card__media">
+          <img src="${producto.imagen}">
+        </div>
+        <h4 class="card__title">${producto.nombre}</h4>
+        <div class="card__price">
+          <span class="price__now">$${producto.precio.toFixed(2)}</span>
+        </div>
+        <button onclick="eliminar(${index})" class="btn btn--ghost">Eliminar</button>
+      </article>`;
+  });
+
+  total.textContent = "$" + suma.toFixed(2);
+}
+
+function eliminar(index) {
+  carrito.splice(index, 1);
+  localStorage.setItem("carrito", JSON.stringify(carrito));
+  mostrarCarrito();
+}
+
+document.getElementById("comprar").addEventListener("click", () => {
+  if (carrito.length === 0) {
+    alert("Tu carrito está vacío ");
+    return;
+  }
+
+  alert("Compra realizada con éxito ¡Gracias por tu compra!");
+  localStorage.removeItem("carrito");
+  carrito = [];
+  mostrarCarrito();
+});
+
+mostrarCarrito();
+</script>
+<script src="JS/categorias.js"></script>
+<script src="JS/js1.js"></script>
+<script src="JS/buscador.js"></script>
+<script src="JS/carrito.js"></script>
+
+</body>
+</html>

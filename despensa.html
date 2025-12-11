@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Despensa</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="CSS/estilos.css">
+<link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.4.1/default/snipcart.css">
+</head>
+<body>
+
+<div class="topbar">
+<div class="container">
+<ul class="topbar__list">
+<li>Envío el mismo día</li>
+<li>Gratis desde $50</li>
+<li>Soporte 24/7</li>
+</ul>
+</div>
+</div>
+
+<header class="header">
+<div class="container header__inner">
+<a href="index.html"><img src="img/logo.png" class="logo"></a>
+
+<button class="btn btn--ghost header__categories" id="btn-categorias">Categorías ▼</button>
+
+<div class="dropdown" id="dropdown-categorias">
+<a href="despensa.html">Despensa</a>
+<a href="bebidas.html">Bebidas</a>
+<a href="aseo.html">Aseo</a>
+<a href="congelados.html">Congelados</a>
+<a href="farmacia.html">Farmacia</a>
+<a href="hogar.html">Hogar</a>
+<a href="comida.html">Comidas</a>
+<a href="tecnologia.html">Tecnología</a>
+</div>
+
+<form class="search">
+<input id="buscador" type="search" placeholder="Buscar productos...">
+<button class="btn btn--primary">🔎</button>
+</form>
+
+<nav class="header__actions">
+<a href="micuenta.html" class="link">Mi cuenta</a>
+<a href="#" class="cart snipcart-checkout">
+<span class="cart__badge snipcart-items-count">0</span>
+</a>
+</nav>
+</div>
+</header>
+
+<section class="products">
+<div class="container">
+<h3 class="section__title">Despensa</h3>
+
+<div class="grid">
+
+<article class="card">
+<div class="card__media">
+<img src="img/imgProductos/deloro.png">
+</div>
+<h4 class="card__title">Arroz Del Oro 2kg</h4>
+<div class="card__price">
+<span class="price__now">$3.99</span>
+</div>
+<div class="card__actions">
+<button class="btn btn--primary snipcart-add-item"
+data-item-id="arroz-oro-2kg"
+data-item-name="Arroz Del Oro 2kg"
+data-item-price="3.99"
+data-item-url="despensa.html"
+data-item-image="img/imgProductos/deloro.png">
+Añadir
+</button>
+</div>
+</article>
+
+<article class="card">
+<div class="card__media">
+<img src="img/imgProductos/frijoles.png">
+</div>
+<h4 class="card__title">Frijoles Negros 500g</h4>
+<div class="card__price">
+<span class="price__now">$1.50</span>
+</div>
+<div class="card__actions">
+<button class="btn btn--primary snipcart-add-item"
+data-item-id="frijoles-negros"
+data-item-name="Frijoles Negros 500g"
+data-item-price="1.50"
+data-item-url="despensa.html"
+data-item-image="img/imgProductos/frijoles.png">
+Añadir
+</button>
+</div>
+</article>
+
+<article class="card">
+<div class="card__media">
+<img src="img/imgProductos/azucar.png">
+</div>
+<h4 class="card__title">Azúcar Morena 1kg</h4>
+<div class="card__price">
+<span class="price__now">$1.20</span>
+</div>
+<div class="card__actions">
+<button class="btn btn--primary snipcart-add-item"
+data-item-id="azucar-morena"
+data-item-name="Azúcar Morena 1kg"
+data-item-price="1.20"
+data-item-url="despensa.html"
+data-item-image="img/imgProductos/azucar.png">
+Añadir
+</button>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<script src="js/buscador.js"></script>
+<script src="js/categorias.js"></script>
+
+<div hidden id="snipcart" data-api-key="ZTNiZjU5NTAtMDViMy00NjJkLThkZDctMmVlOGI2OGY3MDEwNjM5MDEwMTQ2NTIxNTk3MDE4"></div>
+<script src="https://cdn.snipcart.com/themes/v3.4.1/default/snipcart.js"></script>
+
+</body>
+</html>
